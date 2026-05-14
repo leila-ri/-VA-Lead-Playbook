@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>VA Lead Playbook · Home</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<style>
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; }
+  body {
+    font-family: 'Plus Jakarta Sans', -apple-system, sans-serif;
+    background: #FAF7F2;
+    color: #1A1714;
+    min-height: 100vh;
+    display: grid;
+    place-items: center;
+    padding: 40px 24px;
+  }
+  .wrap { max-width: 880px; width: 100%; }
+  h1 { font-size: 44px; font-weight: 800; letter-spacing: -0.03em; margin: 0 0 8px; line-height: 1.05; }
+  .sub { color: #8A847C; font-family: 'JetBrains Mono', monospace; font-size: 14px; margin-bottom: 36px; }
+  .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+  @media (max-width: 720px) { .grid { grid-template-columns: 1fr; } }
+  .card {
+    background: white;
+    border: 2px solid #E5DFD5;
+    border-radius: 16px;
+    padding: 28px 26px;
+    text-decoration: none;
+    color: inherit;
+    transition: transform .15s ease, border-color .15s ease;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  .card:hover { transform: translateY(-3px); border-color: #1A1714; }
+  .card .emoji { font-size: 36px; }
+  .card .t { font-size: 22px; font-weight: 800; letter-spacing: -0.02em; }
+  .card .d { color: #4A453F; font-size: 14.5px; line-height: 1.5; }
+  .card .arrow { margin-top: auto; padding-top: 14px; font-family: 'JetBrains Mono', monospace; font-size: 13px; font-weight: 700; color: #E8472C; }
+  .badge {
+    display: inline-block;
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 11px;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    padding: 4px 10px;
+    border-radius: 999px;
+    font-weight: 700;
+    background: #FFE4DC;
+    color: #E8472C;
+    margin-right: 6px;
+  }
+  .badge.flow { background: #DCE9FB; color: #2A6FDB; }
+  .meta { display: flex; gap: 6px; flex-wrap: wrap; }
+  footer { margin-top: 28px; font-size: 12.5px; color: #8A847C; font-family: 'JetBrains Mono', monospace; text-align: center; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>📞 VA Lead Playbook</h1>
+  <div class="sub">For Roof · HVAC · Gutter · Window VAs</div>
+
+  <div class="grid">
+    <a class="card" href="playbook.html">
+      <div class="emoji">🎓</div>
+      <div class="meta"><span class="badge">Training + Live</span></div>
+      <div class="t">Interactive Playbook</div>
+      <div class="d">Step-by-step walkthrough — inbound → SMS → dial → script → handoff. Switch trades, toggle Training vs Live mode.</div>
+      <div class="arrow">Open playbook →</div>
+    </a>
+
+    <a class="card" href="scripts.html">
+      <div class="emoji">📋</div>
+      <div class="meta"><span class="badge flow">Flowchart</span></div>
+      <div class="t">Full Scripts by Industry</div>
+      <div class="d">One-glance flowchart per trade. Full call script, voicemail, follow-up text, and copy-paste handoff template.</div>
+      <div class="arrow">Open scripts →</div>
+    </a>
+  </div>
+
+  <footer>Updated May 2026 · RoofIgnite · HvacIgnite · Gutter · Window</footer>
+</div>
+</body>
+</html>
